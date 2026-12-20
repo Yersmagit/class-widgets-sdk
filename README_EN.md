@@ -142,9 +142,11 @@ cw-plugin-pack ./my-plugin
 - `.cwplugin` - Recommended plugin format
 - `.zip` - Standard archive format
 
-#### Host runtime dependency deduplication
+#### Dependency deduplication when packaging plugins
 
-`cw-plugin-pack` reads manifests for the latest two stable and latest two prerelease host releases, and only excludes packages with the **same name and version in every available manifest**. Missing latest-stable manifest falls back to full bundling; missing or invalid optional manifests are ignored. See [host dependency exclusion](docs/dependency-exclusion.md).
+When packaging a plugin, `cw-plugin-pack` reads the manifests from the latest two stable releases and the latest two prerelease versions of the host by default, then intersects them to exclude duplicate dependencies.
+
+See [dependency deduplication when packaging plugins](docs/dependency-exclusion.md).
 
 ```bash
 # Manual single manifest
