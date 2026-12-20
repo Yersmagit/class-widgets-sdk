@@ -144,7 +144,7 @@ cw-plugin-pack ./my-plugin
 
 #### Host runtime dependency deduplication
 
-`cw-plugin-pack` reads manifests for the latest two stable and latest two prerelease host releases, and only excludes packages with the **same name and version in every available manifest**. Missing latest-stable manifest falls back to full bundling; missing or invalid optional manifests are ignored.
+`cw-plugin-pack` reads manifests for the latest two stable and latest two prerelease host releases, and only excludes packages with the **same name and version in every available manifest**. Missing latest-stable manifest falls back to full bundling; missing or invalid optional manifests are ignored. See [host dependency exclusion](docs/dependency-exclusion.md).
 
 ```bash
 # Manual single manifest

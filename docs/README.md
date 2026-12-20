@@ -5,6 +5,7 @@
 ## 导航
 
 - [快速开始](quick-start.md)
+- [打包插件时的依赖去重](dependency-exclusion.md)
 - [API 参考](api-reference.md)
   - [WidgetsAPI](widgets.md)
   - [NotificationAPI](notification.md)
